@@ -42,5 +42,24 @@ Absolute peaks after 1 minute:
 - 2.92v  
 Average 2.17  
 Average -2.06  
-
 Overall average 6.57mv  
+= Approved  
+
+IDEA: R32 should go back up a little, to enhance range of trimmer use.  
+FOR: Makes trimmer/calibration easier  
+AGAINST: What if a weak noise transistor can't be boosted enough? 
+= Rejected 
+
+
+IDEA: Move R16 and C4 from  
+between IC2A pin 2 and the switch  
+to
+between IC5B 10 / IC5A 2 and R17 
+Q: Is R17 Necessary? 
+Q: If R17 is removed, can R18 become 10k? 
+Test: 
+
+IDEA: Isolate power supply to Noise Generator 
+
+
+
