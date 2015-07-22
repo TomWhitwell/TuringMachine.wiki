@@ -30,4 +30,8 @@ Average - 5.02
 Overall average 22.5mv 
 
 IDEA: It's operating close to limits of op amps. Reduce voltages at comparator, to make it all more stable. 
+ie: Reduce R6 to reduce the overall CV input levels 
+
+
+http://lushprojects.com/circuitjs/circuitjs.html?cct=$+1+0.000005+10.200277308269968+50+5+43%0Aa+224+176+352+176+0+15+-15+1000000%0Aa+432+192+576+192+0+15+-15+1000000%0Ar+224+112+352+112+0+150000%0Aw+224+112+224+160+0%0Aw+352+112+352+176+0%0A174+112+128+144+256+0+50000+0.5+Resistance%0Ar+112+128+112+64+0+10000%0Ar+112+256+112+320+0+10000%0AR+112+64+64+64+0+0+40+12+0+0+0.5%0AR+112+320+64+320+0+0+40+-12+0+0+0.5%0AR+432+256+336+256+0+1+120+8+0+0+0.5%0Aw+432+208+432+256+2%0Aw+352+176+432+176+2%0Aw+576+192+624+192+2%0Aw+144+160+144+192+2%0Ag+224+192+224+240+0%0Aw+144+160+224+160+0%0A
 
