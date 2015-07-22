@@ -23,8 +23,8 @@ Noon = white noise
 NB: Smooth transition between solid tone and white noise   
 Noise output after calibration:   
 Absolute peaks after 1 minute:   
-+ 10.1v  
-- 9.52v  
++10.1v  
+-9.52v  
 Average + 5.12  
 Average - 5.02  
 Overall average 22.5mv   
@@ -38,8 +38,8 @@ R6 changed to 47K
 Recalibrate as above  
 Noise output after calibration:   
 Absolute peaks after 1 minute: 
-+ 3.4v  
-- 2.92v  
++3.4v  
+-2.92v  
 Average 2.17  
 Average -2.06  
 Overall average 6.57mv  
@@ -57,7 +57,13 @@ to
 between IC5B 10 / IC5A 2 and R17 
 Q: Is R17 Necessary? 
 Q: If R17 is removed, can R18 become 10k? 
-Test: 
+Test:  
+- Remove C4  
+- Short Circuit R16 
+- Now IC2A pin 2 is connected to STEP_16 
+- Replace R17 with 10k (You've now removed R17 from it's original role) 
+- Add 1n capacitor BETWEEN R18 leg closest to Trimmer AND ground - the closest pad on the switch. 
+= Tested and working. 
 
 IDEA: Isolate power supply to Noise Generator 
 
