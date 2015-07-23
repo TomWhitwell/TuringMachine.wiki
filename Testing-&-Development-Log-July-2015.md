@@ -65,7 +65,14 @@ Test:
 - Add 1n capacitor BETWEEN R18 leg closest to Trimmer AND ground - the closest pad on the switch. 
 = Tested and working. 
 
-IDEA: Isolate power supply to Noise Generator 
+IDEA: In PCB layout, isolate power supply to Noise Generator 
 
-
+IDEA: Replace 2 x transistors by using spare 4016 switches as inverters 
+Test: 
+- Remove T2 (left hand side / lower)   
+- Connect right hand side of R24 to Pin 8 of 4016 
+- Connect pin 9 to GND 
+- Connect Pin 6 to right hand side of R25 
+- TEST 
+- If it works, Short R25 - may be unnecessary
 
