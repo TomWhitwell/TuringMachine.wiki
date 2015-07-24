@@ -68,11 +68,20 @@ Test:
 IDEA: In PCB layout, isolate power supply to Noise Generator 
 
 IDEA: Replace 2 x transistors by using spare 4016 switches as inverters 
-Test: 
-- Remove T2 (left hand side / lower)   
-- Connect right hand side of R24 to Pin 8 of 4016 
+Test 1: 
+- Remove T2 (left hand side / lower)   DONE
+- Connect right hand side of R24 to Pin 8 of 4016 done
 - Connect pin 9 to GND 
-- Connect Pin 6 to right hand side of R25 
-- TEST 
+- Lift Pin 6 from socket and connect to right hand side of R25 
+- TEST - WORKS 
 - If it works, Short R25 - may be unnecessary
+- TEST - WORKS 
+
+Test 2: 
+- Remove T3 (upper) 
+- don't need to physically Remove R4
+- Lift pin 5 
+- Connect 4016 pin 1 to pin 5 
+- Connect pin 3 to GND 
+- Connect pin 4 to pin 11 
 
