@@ -7,7 +7,7 @@
 | 3               | TL072                 | TL072 Dual Op Amp                     | IC1, IC6, IC7                                       |                              | 595-TL072CP          |
 | 1               | 4016                  | 4016 Quad Analog Switch               | IC5                                                 |                              | 595-CD4016BE         |
 | 1               | DAC0800               | DAC0800 Digital Analog Converter IC   | U$2                                                 |                              | 926-DAC0800LCN/NOPB  |
-| 3               | 2N3904                | NPN Transistor TO92                   | T1, T2, T3                                          |                              | 512-2N3904TAR        |
+| 1               | 2N3904                | NPN Transistor TO92                   | T1, T2, T3                                          |                              | 512-2N3904TAR        |
 | 1               | TL431                 | Shunt Regulator TO92                  | TL431                                               |                              | 595-TL431BQLPR       |
 | Resistors       |                       |                                       |                                                     |                              |                      |
 | 2               | 470k                  | Resistor                              | R7, R31                                             |                              | 660-MF1/4DC4703F     |
