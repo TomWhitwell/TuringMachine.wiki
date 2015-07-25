@@ -12,7 +12,7 @@
 | Resistors       |                       |                                       |                                                     |                              |                      |
 | 2               | 470k                  | Resistor                              | R7, R31                                             |                              | 660-MF1/4DC4703F     |
 | 1               | 150k                  | Resistor                              | R6                                                  |                              | 660-MF1/4DCT52R1503F |
-| 6               | 100k                  | Resistor                              | R4, R10, R11, R22, R25, R29                         |                              | 603-MFR-25FRF52100K  |
+| 4               | 100k                  | Resistor                              | R10, R11, R22, R29                         |                              | 603-MFR-25FRF52100K  |
 | 2               | 15k                   | Resistor                              | R2, R9                                              |                              | 660-MF1/4DC1502F     |
 | 1               | 68k                   | Resistor                              | R3                                                  |                              | 660-MF1/4LCT52R683G  |
 | 1               | 51k                   | Resistor                              | R5                                                  |                              | 660-MF1/4DCT52R5102F |
