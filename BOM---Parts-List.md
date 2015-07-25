@@ -35,7 +35,7 @@
 | 1               | 50k                   | B50K Song Huei 9mm Tall trimmer pot   | VR3                                                 |                              | Thonk                |
 | 1               | 1m                    | Bourns 3362 Trimmer                   | VR1                                                 |                              | 652-3362P-1-105LF    |
 | 1               | ALPS-SRBV             | Alps SRBV181004 Rotary Switch         | U$1                                                 |                              | 688-SRBV181004       |
-| 1               | T-80-T-SPDT-ON-OFF-ON | (ON)-OFF-(ON) Toggle Switch           | WRITE                                               |                              | 633-M201802          |
+| 1               | T-80-T-SPDT-ON-OFF-ON | (ON)-OFF-(ON) Toggle Switch           | WRITE                                               |                              | 611-7105-001          |
 | Hardware        |                       |                                       |                                                     |                              |                      |
 | 4               |                       | Thonkiconn Socket                     | CLOCK, CV_IN, CV_OUT, NOISE-OUT                     |                              |                      |
 | 1               |                       | 2 x 5 Pin Header                      | POWER                                               |                              | 649-67997-210HLF     |
