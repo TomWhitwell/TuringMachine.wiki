@@ -85,3 +85,6 @@ Test 2:
 - Connect pin 3 to GND 
 - Connect pin 4 to pin 11 
 
+IDEA: 
+Add current limiting resistors to end of clock comparator and control comparators to reduce overall current use & heat generation?? 
+
