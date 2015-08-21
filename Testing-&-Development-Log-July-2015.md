@@ -87,4 +87,9 @@ Test 2:
 
 IDEA: 
 Add current limiting resistors to end of clock comparator and control comparators to reduce overall current use & heat generation?? 
+heat is around ic6 and 4016 
+lifting pin 7 on IC6 = heat goes away 
+hard to measure current on my multimeter 
+TEST: 100k between pin 7 and pin 6 on 4016 
+
 
