@@ -117,3 +117,11 @@ PCB height = 107 mm
 LED position 4140 mils   
 bottom row sockets = 250 mils   
  second row sockets = 825 mils   
+
+Power header 1300 975 1 bottom right   
+Bus 1 3750 975 1 bottom right   
+Bus 2 1300 1775 1 bottom left   
+mounting hole top 950  1800   
+mounting hole bottom 3750  150   
+
+
