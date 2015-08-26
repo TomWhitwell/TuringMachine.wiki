@@ -95,3 +95,25 @@ RESULT: Heat is gone, needs full functional testing. Module power consumption fa
 
 Other two op amps still warm 
 
+---------   
+
+
+Panel building 
+
+Shift to bottom connector   
+
+start of loop   
+end of loop back   
+loop ctrl back   
+step_12_back   
+step 16 back   
++create NOISE_BACK  
+
++ move CV combining IC to back   
+
+
+Radio Music   
+PCB height = 107 mm   
+LED position 4140 mils   
+bottom row sockets = 250 mils   
+ second row sockets = 825 mils   
