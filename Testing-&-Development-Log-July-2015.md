@@ -143,3 +143,19 @@ Bottom sockets 6.35 up - should be 17.1 = move 10.75 up
 Top LEDs 105.156 up - should be 115.906 = move 10.75 up 
 = MOVE (>0 0) (10.75 0);
 
+= MOVE (>0 0) (10.75 0.5); 
+
+Slots: 
+2.54 between centres 
+
+Should be 
+
+Bottom left: 
+Slotted hole 
+Holes
+3  43
+3  7.5 
+125.5 43 
+125.5 7.5  
+
+
