@@ -124,4 +124,22 @@ Bus 2 1300 1775 1 bottom left
 mounting hole top 950  1800   
 mounting hole bottom 3750  150   
 
+Radio Music PANEL 
+Height 128.5
+width 20 
+Bottom Screw holes: 3 12.5 = 7.5 from edge 
+Bottom Sockets: 17.1 up 
+Top LEDs 115.906
+top screw holes 125.5
+
+Turing Panel 
+Should be 128.5 x 50.50
+
+Positions before shifting into place: 
+width 49.5 = move everything up 0.5mm to centre horizontally 
+= MOVE (>0 0) (0 .5);
+
+Bottom sockets 6.35 up - should be 17.1 = move 10.75 up 
+Top LEDs 105.156 up - should be 115.906 = move 10.75 up 
+= MOVE (>0 0) (10.75 0);
 
